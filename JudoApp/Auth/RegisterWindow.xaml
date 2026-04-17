@@ -1,0 +1,78 @@
+﻿<Window x:Class="JudoApp.Auth.RegisterWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Регистрация"
+        Width="900"
+        Height="520"
+        MinWidth="860"
+        MaxWidth="920"
+        MinHeight="500"
+        MaxHeight="550"
+        ResizeMode="CanResize"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="70"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="#050589">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="80"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Image Source="/Images/Judo.png"
+                       Width="50"
+                       Height="50"
+                       Margin="10"/>
+
+                <TextBlock Grid.Column="1"
+                           Text="Регистрация пользователя"
+                           Foreground="White"
+                           FontSize="22"
+                           VerticalAlignment="Center"/>
+            </Grid>
+        </Border>
+
+        <Grid Grid.Row="1">
+            <Border Width="450"
+                    Height="430"
+                    BorderBrush="Black"
+                    BorderThickness="1"
+                    Padding="20"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Center">
+
+                <StackPanel>
+                    <TextBlock Text="Имя пользователя"/>
+                    <TextBox x:Name="tbNewUsername"/>
+
+                    <TextBlock Text="Пароль"/>
+                    <PasswordBox x:Name="pbNewPassword"/>
+
+                    <TextBlock Text="Повторите пароль"/>
+                    <PasswordBox x:Name="pbRepeatPassword"/>
+
+                    <TextBlock Text="Роль при самостоятельной регистрации"/>
+                    <ComboBox x:Name="cbRole"
+                              Height="30"
+                              Margin="0,0,0,5"
+                              SelectedIndex="0"
+                              IsEnabled="False">
+                        <ComboBoxItem Content="Guest"/>
+                    </ComboBox>
+
+                    <Button x:Name="btnCreate"
+                            Content="Создать аккаунт"
+                            Style="{StaticResource PrimaryButton}"/>
+
+                    <Button x:Name="btnBack"
+                            Content="Назад"/>
+                </StackPanel>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>

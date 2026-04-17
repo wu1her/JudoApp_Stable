@@ -1,0 +1,125 @@
+﻿<Window x:Class="JudoApp.Certificates.CertificatePreviewWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Сертификат"
+        Width="654.55"
+        Height="800"
+        MinWidth="620"
+        MaxWidth="700"
+        MinHeight="760"
+        MaxHeight="840"
+        ResizeMode="CanResize"
+        WindowStartupLocation="CenterScreen"
+        Background="White">
+
+    <Viewbox Stretch="Uniform"
+             StretchDirection="Both">
+        <Grid Width="900"
+              Height="1100">
+            <Canvas>
+                <Polygon Points="520,0 900,0 900,650 800,600"
+                         Fill="#FF8B00"/>
+                <Polygon Points="800,600 900,650 900,1100 350,1100"
+                         Fill="#FCE300"/>
+            </Canvas>
+
+            <Grid Margin="20">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="120"/>
+                    <RowDefinition Height="80"/>
+                    <RowDefinition Height="120"/>
+                    <RowDefinition Height="70"/>
+                    <RowDefinition Height="70"/>
+                    <RowDefinition Height="70"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="80"/>
+                </Grid.RowDefinitions>
+
+                <TextBlock Grid.Row="0"
+                           Text="Certificate"
+                           FontSize="70"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Center"/>
+
+                <StackPanel Grid.Row="1" HorizontalAlignment="Center">
+                    <TextBlock x:Name="tbCompetitionName"
+                               FontSize="18"
+                               HorizontalAlignment="Center"/>
+                    <TextBlock x:Name="tbOrganizerName"
+                               FontSize="18"
+                               HorizontalAlignment="Center"/>
+                </StackPanel>
+
+                <TextBlock Grid.Row="2"
+                           Text="JUDO"
+                           FontSize="50"
+                           FontWeight="Bold"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Center"/>
+
+                <Grid Grid.Row="3">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBlock x:Name="tbAgeClass"
+                               Grid.Column="0"
+                               FontSize="18"
+                               FontWeight="Bold"
+                               HorizontalAlignment="Center"
+                               VerticalAlignment="Center"/>
+
+                    <TextBlock x:Name="tbWeightClass"
+                               Grid.Column="1"
+                               FontSize="18"
+                               FontWeight="Bold"
+                               HorizontalAlignment="Center"
+                               VerticalAlignment="Center"/>
+                </Grid>
+
+                <TextBlock x:Name="tbPlace"
+                           Grid.Row="4"
+                           FontSize="30"
+                           FontWeight="Bold"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Center"/>
+
+                <TextBlock x:Name="tbFullName"
+                           Grid.Row="5"
+                           FontSize="34"
+                           FontWeight="Bold"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Center"/>
+
+                <TextBlock x:Name="tbSportsClub"
+                           Grid.Row="6"
+                           FontSize="22"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Top"
+                           Margin="0,10,0,0"/>
+
+                <Grid Grid.Row="7">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="250"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Image Grid.Column="0"
+                           Source="/Images/Judo.png"
+                           Width="55"
+                           Height="55"
+                           HorizontalAlignment="Left"
+                           VerticalAlignment="Bottom"/>
+
+                    <TextBlock x:Name="tbCompetitionInfo"
+                               Grid.Column="1"
+                               FontSize="18"
+                               HorizontalAlignment="Center"
+                               VerticalAlignment="Bottom"
+                               Margin="0,0,0,20"/>
+                </Grid>
+            </Grid>
+        </Grid>
+    </Viewbox>
+</Window>

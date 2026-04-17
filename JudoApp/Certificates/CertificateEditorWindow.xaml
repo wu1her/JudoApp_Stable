@@ -1,0 +1,143 @@
+﻿<Window x:Class="JudoApp.Certificates.CertificateEditorWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Диплом"
+        Width="700"
+        Height="640"
+        MinWidth="700"
+        MinHeight="640"
+        MaxWidth="750"
+        MaxHeight="690"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="CanResize"
+        Background="White">
+
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="10"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="12"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock x:Name="tbHeader"
+                   Grid.Row="0"
+                   Text="Диплом"
+                   FontSize="20"
+                   FontWeight="Bold"/>
+
+        <Border Grid.Row="2"
+                BorderBrush="#D9D9D9"
+                BorderThickness="1"
+                CornerRadius="4"
+                Padding="12">
+
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="180"/>
+                        <ColumnDefinition Width="12"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="34"/>
+                        <RowDefinition Height="8"/>
+                        <RowDefinition Height="34"/>
+                        <RowDefinition Height="8"/>
+                        <RowDefinition Height="34"/>
+                        <RowDefinition Height="8"/>
+                        <RowDefinition Height="34"/>
+                        <RowDefinition Height="8"/>
+                        <RowDefinition Height="34"/>
+                        <RowDefinition Height="8"/>
+                        <RowDefinition Height="34"/>
+                        <RowDefinition Height="8"/>
+                        <RowDefinition Height="34"/>
+                        <RowDefinition Height="8"/>
+                        <RowDefinition Height="34"/>
+                        <RowDefinition Height="8"/>
+                        <RowDefinition Height="34"/>
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Grid.Row="0" Grid.Column="0" Text="ID" VerticalAlignment="Center"/>
+                    <TextBox x:Name="tbCertificateId"
+                             Grid.Row="0" Grid.Column="2"
+                             Height="28"
+                             IsReadOnly="True"
+                             VerticalAlignment="Center"/>
+
+                    <TextBlock Grid.Row="2" Grid.Column="0" Text="Участник" VerticalAlignment="Center"/>
+                    <ComboBox x:Name="cbParticipant"
+                              Grid.Row="2" Grid.Column="2"
+                              Height="28"
+                              VerticalAlignment="Center"
+                              DisplayMemberPath="Value"
+                              SelectedValuePath="Key"/>
+
+                    <TextBlock Grid.Row="4" Grid.Column="0" Text="Место" VerticalAlignment="Center"/>
+                    <ComboBox x:Name="cbPlace"
+                              Grid.Row="4" Grid.Column="2"
+                              Height="28"
+                              VerticalAlignment="Center">
+                        <ComboBoxItem Content="1st Place"/>
+                        <ComboBoxItem Content="2nd Place"/>
+                        <ComboBoxItem Content="3rd Place"/>
+                    </ComboBox>
+
+                    <TextBlock Grid.Row="6" Grid.Column="0" Text="Соревнование" VerticalAlignment="Center"/>
+                    <TextBox x:Name="tbCompetitionName"
+                             Grid.Row="6" Grid.Column="2"
+                             Height="28"
+                             VerticalAlignment="Center"/>
+
+                    <TextBlock Grid.Row="8" Grid.Column="0" Text="Организатор" VerticalAlignment="Center"/>
+                    <TextBox x:Name="tbOrganizerName"
+                             Grid.Row="8" Grid.Column="2"
+                             Height="28"
+                             VerticalAlignment="Center"/>
+
+                    <TextBlock Grid.Row="10" Grid.Column="0" Text="Возрастная категория" VerticalAlignment="Center"/>
+                    <TextBox x:Name="tbAgeClass"
+                             Grid.Row="10" Grid.Column="2"
+                             Height="28"
+                             VerticalAlignment="Center"/>
+
+                    <TextBlock Grid.Row="12" Grid.Column="0" Text="Весовая категория" VerticalAlignment="Center"/>
+                    <TextBox x:Name="tbWeightClass"
+                             Grid.Row="12" Grid.Column="2"
+                             Height="28"
+                             VerticalAlignment="Center"/>
+
+                    <TextBlock Grid.Row="14" Grid.Column="0" Text="Место проведения" VerticalAlignment="Center"/>
+                    <TextBox x:Name="tbCompetitionLocation"
+                             Grid.Row="14" Grid.Column="2"
+                             Height="28"
+                             VerticalAlignment="Center"/>
+
+                    <TextBlock Grid.Row="16" Grid.Column="0" Text="Дата соревнования" VerticalAlignment="Center"/>
+                    <TextBox x:Name="tbCompetitionDateText"
+                             Grid.Row="16" Grid.Column="2"
+                             Height="28"
+                             VerticalAlignment="Center"/>
+                </Grid>
+            </ScrollViewer>
+        </Border>
+
+        <StackPanel Grid.Row="4"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Right">
+            <Button x:Name="btnSave"
+                    Content="Сохранить"
+                    Width="130"
+                    Height="36"
+                    Margin="0,0,10,0"/>
+            <Button x:Name="btnCancel"
+                    Content="Отмена"
+                    Width="130"
+                    Height="36"
+                    Margin="0,0,10,0"/>
+        </StackPanel>
+    </Grid>
+</Window>
